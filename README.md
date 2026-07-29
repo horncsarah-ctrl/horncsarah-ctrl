@@ -6,7 +6,7 @@ Estudante de Ciência da Computação na UTFPR (1° Semestre) com formação té
 
 ### 🎯 Sobre mim
 
-- 🎓 Cursando **Ciência da Computação na **UTFPR** (Universidade Tecnológica Federal do Paraná)
+- 🎓 Cursando Ciência da Computação na **UTFPR** (Universidade Tecnológica Federal do Paraná)
 - 🏫 Cursando ensino técnico focado em **Informática e Programação**
 - 💼 Formação técnica prévia em **Administração**
 - 🐍 Aprofundando conhecimentos em **Python** criando projetos práticos e mais elaborados
