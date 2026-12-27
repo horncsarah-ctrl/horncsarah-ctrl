@@ -1,6 +1,6 @@
 # Olá, eu sou Sarah 👋
 
-Estudante de Ciência da Computação na UTFPR (1° Semestre) com formação técnica em Administração, combinando base lógica, desenvolvimento e visão de processos para ingressar na área de Tecnologia.
+Estudante de Ciência da Computação na UTFPR (2° Semestre) com formação técnica em Administração, combinando base lógica, desenvolvimento e visão de processos para ingressar na área de Tecnologia.
 
 ---
 
